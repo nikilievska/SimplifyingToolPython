@@ -1,0 +1,20 @@
+# Core
+numpy
+pandas
+
+# NLP
+nltk
+textstat
+transformers
+datasets
+
+# Machine Learning / models
+torch
+
+# Utilities
+tqdm
+requests
+certifi
+
+# For Jupyter experiments (optional)
+jupyter
